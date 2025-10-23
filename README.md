@@ -60,8 +60,9 @@ plt.plot(t,s)
 
 
 ## Tabular Column
+![WhatsApp Image 2025-10-23 at 13 33 12_bdefb95c](https://github.com/user-attachments/assets/da72cf7e-1ef5-42ee-924c-bec5a35d98fc)
 
-## Calculation
+
 
 ## Result
 
